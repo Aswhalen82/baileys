@@ -1,5 +1,5 @@
 {
-  "name": "@ky-dev/baileys",
+  "name": "@aswhalen82/baileys",
   "version": "8.0.12",
   "description": "Websocket Whatsapp API for Node.js",
   "keywords": [
@@ -12,13 +12,13 @@
     "proto",
     "whatsapp-websocket"
   ],
-  "homepage": "https://github.com/KY-DEV1/Baileys",
+  "homepage": "https://github.com/Aswhalen82/baileys#readme",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/KY-DEV1/Baileys.git"
+    "url": "git+https://github.com/Aswhalen82/baileys.git"
   },
   "license": "MIT",
-  "author": "ky-dev",
+  "author": "Aswhalen82",
   "main": "./lib/index.js",
   "files": [
     "lib/*",
@@ -28,9 +28,8 @@
     "changelog:update": "conventional-changelog -p angular -i CHANGELOG.md -s -r 0",
     "changelog:preview": "conventional-changelog -p angular -u",
     "changelog:last": "conventional-changelog -p angular -r 2",
-    "gen:protobuf": "sh WAProto/GenerateStatics.sh",
     "example": "node --inspect Example/example.js",
-    "lint": "eslint src --ext .js",
+    "lint": "eslint lib --ext .js",
     "lint:fix": "yarn lint --fix",
     "release": "release-it",
     "test": "jest"
@@ -82,7 +81,7 @@
     "audio-decode": {
       "optional": true
     },
-    "chalk": { "optional": true }, 
+    "chalk": { "optional": true },
     "jimp": {
       "optional": true
     },
@@ -98,6 +97,6 @@
     "lib": "lib"
   },
   "bugs": {
-    "url": "https://github.com/KY-DEV1/Baileys/issues"
+    "url": "https://github.com/Aswhalen82/baileys/issues"
   }
 }

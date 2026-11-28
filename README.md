@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://camo.githubusercontent.com/c1f3b7dcf8145e1a0d91e90aae2b7080e761e88b7d770e0e8429c369d7311425/68747470733a2f2f66696c65732e636174626f782e6d6f652f6335733967302e6a7067" alt="WhatsApp Baileys" width="100%" />
+<img src="https://files.catbox.moe/c5s9g0.jpg" alt="WhatsApp Baileys" width="100%" />
 
 <br/>
 <br/>
 
-# @ky-dev/baileys
+# @aswhalen82/baileys
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" />
 </p>
 
-**Open-source WhatsApp automation library 2014 no browser required.**  
+**Open-source WhatsApp automation library, no browser required.**
 Built on WebSocket for speed, stability, and full multi-device support.
 
 <br/>
@@ -23,11 +23,11 @@ Built on WebSocket for speed, stability, and full multi-device support.
 [Installation](#getting-started)
 </div>
 
-## What is @ky-dev/baileys?
+## What is @aswhalen82/baileys?
 
-**@skycodee/baileys** is a powerful, open-source library for developers who need reliable WhatsApp automation without the overhead of a browser. Powered by **WebSocket technology**, it supports message management, group administration, interactive messages, and action buttons all in a lightweight and modular package.
+**@aswhalen82/baileys** is a powerful, open-source library for developers who need reliable WhatsApp automation without the overhead of a browser. Powered by **WebSocket technology**, it supports message management, group administration, interactive messages, and action buttons all in a lightweight and modular package.
 
-Actively maintained with continuous improvements to **pairing stability**, **session management**, and **WhatsApp multi-device compatibility**.
+Improved with fixes for **pairing stability**, **session management**, and **WhatsApp multi-device compatibility**.
 
 Perfect for:
 - Business bots & chat automation
@@ -41,7 +41,7 @@ Perfect for:
 
 | Feature | Description |
 |---|---|
-| **Custom Pairing** | Stable pairing with your own codes no disconnection issues |
+| **Custom Pairing** | Stable pairing with your own codes, no disconnection issues |
 | **Interactive Messages** | Buttons, menus, native flows, and more |
 | **Session Management** | Automatic, efficient, and long-term stable |
 | **Multi-Device Support** | Fully compatible with WhatsApp's latest multi-device API |
@@ -53,24 +53,26 @@ Perfect for:
 
 ## Getting Started
 
-Install via npm or yarn:
+Install directly from this repository:
 
 ```bash
-npm install @whiskeysockets/baileys
+npm install github:Aswhalen82/baileys
 # or
-yarn add @whiskeysockets/baileys
+yarn add github:Aswhalen82/baileys
 ```
 
 Then import and initialize:
 
 ```javascript
-const { makeWASocket, useMultiFileAuthState } = require("@whiskeysockets/baileys");
+const { makeWASocket, useMultiFileAuthState } = require("@aswhalen82/baileys");
 
 const { state, saveCreds } = await useMultiFileAuthState("auth_info");
 const sock = makeWASocket({ auth: state });
 
 sock.ev.on("creds.update", saveCreds);
 ```
+
+For a full working example, see [Example/example.js](./Example/example.js).
 
 ---
 
@@ -285,3 +287,11 @@ await sock.sendMessage(target, {
 }, { quoted: m });
 ```
 </details>
+
+---
+
+## Credits & License
+
+This library is a fork of [KY-DEV1/Baileys](https://github.com/KY-DEV1/Baileys), which itself is based on [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys).
+
+Released under the [MIT License](./LICENSE). All credit for the original implementation goes to the original authors.
